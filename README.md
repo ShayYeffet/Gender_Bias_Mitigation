@@ -74,7 +74,7 @@ success in balancing the bias over both genders (male/female) using our rewritin
 ---
 
 ## 🤝 Team
-- Ariel Soffer
-- Katherine Zablianov
 - Shay Yeffet
+- Ariel Soffer
 - Neta Robinzon Butbul
+- Katherine Zablianov
